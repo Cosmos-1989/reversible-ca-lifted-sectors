@@ -1,0 +1,17 @@
+experiment: gap_scaling
+output_dir: results/single_gap_scaling
+model:
+  kind: single
+  N: 65537
+  m0_sq: 0
+  L_values: [64, 128, 256, 512]
+simulation:
+  mode: paired
+  steps_factor: 6
+  save_stride: 1
+initial_condition:
+  kind: single_fourier
+  amplitude: 5
+  mode_number: 1
+  phase: 0.0
+  direction: forward

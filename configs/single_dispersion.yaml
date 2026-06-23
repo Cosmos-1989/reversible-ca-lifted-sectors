@@ -1,0 +1,17 @@
+experiment: dispersion
+output_dir: results/single_dispersion
+model:
+  kind: single
+  L: 2048
+  N: 65537
+  m0_sq: 1
+  mode_numbers: [0, 1, 2, 3, 4, 5, 6, 8, 10, 12]
+simulation:
+  mode: paired
+  steps: 10
+  save_stride: 1
+initial_condition:
+  kind: single_fourier
+  amplitude: 1000
+  phase: 0.0
+  direction: forward

@@ -1,0 +1,31 @@
+experiment: locked_branches
+output_dir: results/two_locked_branches
+model:
+  kind: two_species
+  L: 512
+  N: 65537
+  m_phi_sq: 0
+  m_chi_sq: 0
+  eta: 1
+  lambda_phi: 0
+  lambda_chi: 0
+  g: 0
+  mode_numbers: [0, 1, 2, 3, 4]
+simulation:
+  mode: paired
+  steps: 256
+  save_stride: 1
+initial_condition:
+  kind: locked_branch_mode
+  amplitude: 1000
+  phase: 0.0
+  direction: forward
+branch_settings:
+  u:
+    amplitude: 1000
+    steps: 256
+    trim_start: 32
+  v:
+    amplitude: 1000
+    steps: 8
+    trim_start: 1

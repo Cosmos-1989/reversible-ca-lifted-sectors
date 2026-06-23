@@ -1,0 +1,155 @@
+{
+  "config": {
+    "experiment": "locked_branches",
+    "output_dir": "results/two_locked_branches",
+    "model": {
+      "kind": "two_species",
+      "L": 512,
+      "N": 65537,
+      "m_phi_sq": 0,
+      "m_chi_sq": 0,
+      "eta": 1,
+      "lambda_phi": 0,
+      "lambda_chi": 0,
+      "g": 0,
+      "mode_numbers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "simulation": {
+      "mode": "paired",
+      "steps": 256,
+      "save_stride": 1
+    },
+    "initial_condition": {
+      "kind": "locked_branch_mode",
+      "amplitude": 1000,
+      "phase": 0.0,
+      "direction": "forward"
+    },
+    "branch_settings": {
+      "u": {
+        "amplitude": 1000,
+        "steps": 256,
+        "trim_start": 32
+      },
+      "v": {
+        "amplitude": 1000,
+        "steps": 8,
+        "trim_start": 1
+      }
+    }
+  },
+  "audit": {
+    "u_rows": [
+      {
+        "mode_number": 0,
+        "k": 0.0,
+        "omega": 0.0,
+        "omega_recurrence": 0.0,
+        "omega_phase": 0.0,
+        "omega_fft": 0.027925268031909273,
+        "omega_theory": 0.0,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 1,
+        "k": 0.01227184630308513,
+        "omega": 0.012271846303070126,
+        "omega_recurrence": 0.012271846303070126,
+        "omega_phase": 0.012285895709081188,
+        "omega_fft": 0.027925268031909273,
+        "omega_theory": 0.01227184630308513,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 2,
+        "k": 0.02454369260617026,
+        "omega": 0.02454369260620071,
+        "omega_recurrence": 0.02454369260620071,
+        "omega_phase": 0.02454348832140946,
+        "omega_fft": 0.027925268031909273,
+        "omega_theory": 0.02454369260617026,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 3,
+        "k": 0.03681553890925539,
+        "omega": 0.03681553890925121,
+        "omega_recurrence": 0.03681553890925121,
+        "omega_phase": 0.03681517940707104,
+        "omega_fft": 0.027925268031909273,
+        "omega_theory": 0.03681553890925539,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 4,
+        "k": 0.04908738521234052,
+        "omega": 0.04908738521234253,
+        "omega_recurrence": 0.04908738521234253,
+        "omega_phase": 0.04908738664220627,
+        "omega_fft": 0.05585053606381855,
+        "omega_theory": 0.04908738521234052,
+        "nowrap_pass": true
+      }
+    ],
+    "v_rows": [
+      {
+        "mode_number": 0,
+        "k": 0.0,
+        "omega": 1.5707963267948966,
+        "omega_recurrence": 1.5707963267948966,
+        "omega_phase": 0.31415926535897915,
+        "omega_fft": 1.5707963267948966,
+        "omega_theory": 1.5707963267948966,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 1,
+        "k": 0.01227184630308513,
+        "omega": 1.5708716249558232,
+        "omega_recurrence": 1.5708716249558232,
+        "omega_phase": 1.5708708353014103,
+        "omega_fft": 1.5707963267948966,
+        "omega_theory": 1.570871624955823,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 2,
+        "k": 0.02454369260617026,
+        "omega": 1.5710975081032457,
+        "omega_recurrence": 1.5710975081032457,
+        "omega_phase": 1.5710965954294718,
+        "omega_fft": 1.5707963267948966,
+        "omega_theory": 1.5710975081032459,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 3,
+        "k": 0.03681553890925539,
+        "omega": 1.571473942258403,
+        "omega_recurrence": 1.571473942258403,
+        "omega_phase": 1.5714745321868666,
+        "omega_fft": 1.5707963267948966,
+        "omega_theory": 1.571473942258403,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 4,
+        "k": 0.04908738521234052,
+        "omega": 1.5720008708810083,
+        "omega_recurrence": 1.5720008708810083,
+        "omega_phase": 1.5719977542658123,
+        "omega_fft": 1.5707963267948966,
+        "omega_theory": 1.5720008708810083,
+        "nowrap_pass": true
+      }
+    ]
+  },
+  "command": "scripts/run_two_species.py --config configs/two_locked.yaml",
+  "git_commit_hash": null
+}

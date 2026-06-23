@@ -1,0 +1,141 @@
+{
+  "config": {
+    "experiment": "dispersion",
+    "output_dir": "results/single_dispersion",
+    "model": {
+      "kind": "single",
+      "L": 2048,
+      "N": 65537,
+      "m0_sq": 1,
+      "mode_numbers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    "simulation": {
+      "mode": "paired",
+      "steps": 10,
+      "save_stride": 1
+    },
+    "initial_condition": {
+      "kind": "single_fourier",
+      "amplitude": 1000,
+      "phase": 0.0,
+      "direction": "forward"
+    }
+  },
+  "audit": {
+    "scans": [
+      {
+        "mode_number": 0,
+        "k": 0.0,
+        "omega": 1.0471975511965976,
+        "omega_recurrence": 1.0471975511965976,
+        "omega_phase": 1.3179006709873964e-16,
+        "omega_fft": 0.6981317007977318,
+        "omega_theory": 1.0471975511965976,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 1,
+        "k": 0.0030679615757712823,
+        "omega": 1.047202985428689,
+        "omega_recurrence": 1.047202985428689,
+        "omega_phase": 1.047202513678525,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.047202985428689,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 2,
+        "k": 0.006135923151542565,
+        "omega": 1.0472192879715194,
+        "omega_recurrence": 1.0472192879715194,
+        "omega_phase": 1.0472182781345032,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0472192879715194,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 3,
+        "k": 0.009203884727313847,
+        "omega": 1.0472464583647825,
+        "omega_recurrence": 1.0472464583647825,
+        "omega_phase": 1.0472462153591264,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0472464583647825,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 4,
+        "k": 0.01227184630308513,
+        "omega": 1.0472844958413836,
+        "omega_recurrence": 1.0472844958413836,
+        "omega_phase": 1.0472859122774516,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0472844958413836,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 5,
+        "k": 0.015339807878856412,
+        "omega": 1.0473333993275609,
+        "omega_recurrence": 1.0473333993275609,
+        "omega_phase": 1.0473333324244414,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0473333993275609,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 6,
+        "k": 0.018407769454627694,
+        "omega": 1.0473931674430585,
+        "omega_recurrence": 1.0473931674430585,
+        "omega_phase": 1.0473926556123188,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0473931674430585,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 8,
+        "k": 0.02454369260617026,
+        "omega": 1.0475452905098925,
+        "omega_recurrence": 1.0475452905098925,
+        "omega_phase": 1.0475453237545942,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0475452905098925,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 10,
+        "k": 0.030679615757712823,
+        "omega": 1.0477408478795562,
+        "omega_recurrence": 1.0477408478795562,
+        "omega_phase": 1.0477390735750391,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0477408478795565,
+        "nowrap_pass": true
+      },
+      {
+        "mode_number": 12,
+        "k": 0.03681553890925539,
+        "omega": 1.0479798175050083,
+        "omega_recurrence": 1.0479798175050083,
+        "omega_phase": 1.0479782039091032,
+        "omega_fft": 1.3962634015954636,
+        "omega_theory": 1.0479798175050086,
+        "nowrap_pass": true
+      }
+    ]
+  },
+  "command": "scripts/run_single.py --config configs/single_dispersion.yaml",
+  "git_commit_hash": null
+}

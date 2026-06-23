@@ -1,0 +1,32 @@
+experiment: velocity_locking
+output_dir: results/two_velocity_locking
+model:
+  kind: two_species
+  L: 256
+  N: 65537
+  m_phi_sq: 0
+  m_chi_sq: 0
+  eta: 0
+  lambda_phi: 1
+  lambda_chi: 1
+  g: 1
+  mode_numbers: [1, 2, 3, 4]
+clock:
+  period: 4
+  gradient_phi: [0, 1, 2, 3]
+  gradient_chi: [0, 2]
+  mass_phi: [0, 1, 2, 3]
+  mass_chi: [0, 1, 2, 3]
+  eta: [0, 1, 2, 3]
+  lambda_phi: [0, 1, 2, 3]
+  lambda_chi: [0, 1, 2, 3]
+  g: [0, 1, 2, 3]
+simulation:
+  mode: paired
+  steps: 512
+  save_stride: 1
+initial_condition:
+  kind: locked_branch_mode
+  amplitude: 2
+  phase: 0.0
+  direction: forward

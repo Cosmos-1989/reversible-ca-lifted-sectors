@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Manuscript sources, bibliography, and LaTeX build artifacts (excluded by request)
+*.tex
+*.pdf
+*.bib
+*.bbl
+*.blg
+*.aux
+*.log
+*.out
+*.bst
+*.spl
+*.synctex.gz
+
+# Private notes (not published)
+lorentz_ca_deep_review_report.md
+lorentz_ca_review_round2.md
+numerical_experiment_requirements.md
+
+# Manuscript packaging
+submission_package_min/
+submission_package_min 2/
+submission_package_min.zip
+elsarticle.zip

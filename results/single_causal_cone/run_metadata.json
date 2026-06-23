@@ -1,0 +1,50 @@
+{
+  "config": {
+    "experiment": "causal_cone",
+    "output_dir": "results/single_causal_cone",
+    "model": {
+      "kind": "single",
+      "L": 256,
+      "N": 65537,
+      "m0_sq": 0
+    },
+    "simulation": {
+      "mode": "paired",
+      "steps": 80,
+      "save_stride": 1
+    },
+    "initial_condition": {
+      "kind": "compact_support",
+      "site": 32,
+      "amplitude": 3,
+      "width": 1
+    },
+    "perturbation": {
+      "field": "phi",
+      "site": 32,
+      "amplitude": 1
+    }
+  },
+  "audit": {
+    "audit_a": {
+      "N": 65537,
+      "nowrap_pass": true,
+      "paired_consistent": true,
+      "max_abs_phi": 3,
+      "max_abs_pi": 6,
+      "max_abs_chi": null,
+      "max_abs_rho": null
+    },
+    "audit_b": {
+      "N": 65537,
+      "nowrap_pass": true,
+      "paired_consistent": true,
+      "max_abs_phi": 4,
+      "max_abs_pi": 8,
+      "max_abs_chi": null,
+      "max_abs_rho": null
+    }
+  },
+  "command": "scripts/run_single.py --config configs/single_causal.yaml",
+  "git_commit_hash": null
+}
